@@ -1,0 +1,31 @@
+{
+  "name": "template-startup",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A startup website template: problem, product, traction, team, investors, jobs and contact. Next.js static export with Tailwind.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "packageManager": "pnpm@12.10.1",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "preview": "pnpm dlx serve@14.2.4 out",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "24.19.2",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "postcss": "8.5.32",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3"
+  }
+}
