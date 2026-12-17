@@ -17,7 +17,7 @@ None of: gradients, glows, gradient text, emoji, uppercase tracked labels, pill 
 
 - Product: a seed-stage company making food trays, film and mailers from farmed kelp, telling grocers, investors and future hires what it does
 - Character: grounded, coastal, plain-spoken
-- World: kelp lines off the Maine coast, a packing table, kraft paper and sea water
+- World: kelp lines off the Cornish coast, a packing table, kraft paper and sea water
 - Moments: the hero scene (kelp on a farm line above, the tray of tomatoes and mailer below) and the deep-sea materials section with each format's specs
 - Signature: the tide line, a thin wavy rule in kelp brown between the paper sections
 

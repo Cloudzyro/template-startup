@@ -32,7 +32,7 @@ pnpm preview    # serve the built site
 - **Sample and placeholder content:** the traction figures, the quote and the investor names are made up for the template and labeled as such on the page. Replace them with real ones or remove the sections from `src/app/page.tsx`.
 - **Contact form:** set `NEXT_PUBLIC_FORM_ENDPOINT` to your form service's address (Formspree, Basin, a Supabase function or similar). It receives a normal form POST with name, email, company, topic and message. Without it, the form opens the visitor's email app with the message filled in, addressed to `site.email`.
 - **Your address on the web:** set `NEXT_PUBLIC_SITE_URL` (or edit `site.url`) so the sitemap and social cards use absolute links.
-- **Colors and fonts:** the `@theme` variables in `src/app/globals.css`; fonts in `src/app/layout.tsx`.
+- **Colours and fonts:** the `@theme` variables in `src/app/globals.css`; fonts in `src/app/layout.tsx`.
 - **Pictures:** the hero scene is `src/components/KelpScene.tsx`. Replace it with your own image or product view. Replace `public/og.png` (1200x630) and `src/app/icon.svg`.
 
 Copy `.env.example` to `.env.local` for local work. Both variables are optional and read at build time.

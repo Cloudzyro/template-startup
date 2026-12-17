@@ -169,7 +169,7 @@ export default function Home() {
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div>
               <h2 className={sectionTitle}>Jobs</h2>
-              <p className="mt-4 text-[18px] text-ink-2">{jobs.length} open roles. All in or near Portland unless it says otherwise.</p>
+              <p className="mt-4 text-[18px] text-ink-2">{jobs.length} open roles. All in or near Penryn unless it says otherwise.</p>
             </div>
             <Link href="/jobs/" className="text-[15px] font-medium text-accent underline underline-offset-4 hover:text-accent-hover">
               All jobs

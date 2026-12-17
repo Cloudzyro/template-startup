@@ -8,7 +8,7 @@ export function Footer() {
       <div className="mx-auto grid max-w-6xl gap-8 px-5 py-12 sm:px-8 md:grid-cols-[1fr_auto]">
         <div>
           <Logo light />
-          <p className="mt-3 max-w-sm text-[14px] leading-6 text-sea-ink-2">Packaging made from kelp farmed off the coast of Maine.</p>
+          <p className="mt-3 max-w-sm text-[14px] leading-6 text-sea-ink-2">Packaging made from kelp farmed off the coast of Cornwall.</p>
         </div>
         <nav aria-label="Footer" className="flex flex-wrap gap-x-8 gap-y-3 text-[14px] text-sea-ink-2">
           {site.nav.map((item) => (

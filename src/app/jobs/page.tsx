@@ -4,7 +4,7 @@ import { jobs } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Jobs",
-  description: "Open roles at Tidewell: manufacturing, research and sales, mostly in Portland, Maine.",
+  description: "Open roles at Tidewell: manufacturing, research and sales, mostly in Penryn, Cornwall.",
   alternates: { canonical: "/jobs/" },
 };
 

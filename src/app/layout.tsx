@@ -29,7 +29,7 @@ export const viewport: Viewport = { themeColor: "#f2eee4" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-US" className={`${albert.variable} ${martian.variable}`}>
+    <html lang="en-GB" className={`${albert.variable} ${martian.variable}`}>
       <body className="min-h-dvh overflow-x-clip">
         <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-card focus:px-4 focus:py-2">
           Skip to content
